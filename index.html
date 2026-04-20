@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sajjad Khan — Portfolio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <script>
+        tailwindcss.config = { theme: { extend: { fontFamily: { inter: ['Inter', 'sans-serif'] } } } }
+    </script>
+
+</head>
+
+<body class="font-inter">
+
+ 
+    <div class="left-panel" id="leftPanel">
+        <img src="./my name sajjad khan.jpeg" alt="Sajjad Khan">
+        <div class="left-overlay"></div>
+        <div class="left-gradient"></div>
+
+
+        <div id="imgParticles"></div>
+
+        <!-- Bottom Info -->
+        <div class="left-info">
+            <div class="left-name">Sajjad<br>Khan</div>
+            <div class="left-role">Full-Stack Developer & Designer</div>
+            <div class="left-socials">
+                <a href="#"><span class="iconify" data-icon="mdi:github" data-width="18"></span></a>
+                <a href="#"><span class="iconify" data-icon="mdi:linkedin" data-width="18"></span></a>
+                <a href="#"><span class="iconify" data-icon="mdi:twitter" data-width="18"></span></a>
+                <a href="#"><span class="iconify" data-icon="mdi:instagram" data-width="18"></span></a>
+                <a href="#"><span class="iconify" data-icon="mdi:whatsapp" data-width="18"></span></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="right-panel">
+
+    
+        <nav class="top-nav" id="topNav">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <div class="w-2.5 h-2.5 rounded-full bg-gradient-to-br from-cyan-400 to-purple-500"
+                        style="animation:pulse 2s infinite;"></div>
+                    <span class="text-sm font-black text-white tracking-tight">SK<span class="gt-cyan">.</span></span>
+                </div>
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="#hero" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                <a href="#contact" class="btn-primary" style="padding:0.5rem 1.2rem;font-size:0.7rem;">Let's Talk</a>
+            </div>
+        </nav>
+
+        
+        <section id="hero" class="hero-sec">
+            <div class="status-badge">
+                <div class="status-dot"></div>
+                <span
+                    style="font-size:0.7rem;font-weight:600;color:#10b981;letter-spacing:0.1em;text-transform:uppercase;">Available
+                    for Work</span>
+            </div>
+
+            <div class="hero-line"></div>
+
+            <h1 class="hero-title">
+                <span class="word" style="animation-delay:0.4s;">I</span>
+                <span class="word" style="animation-delay:0.5s;">Build</span>
+                <span class="word" style="animation-delay:0.6s;color:#06b6d4;">Digital</span><br>
+                <span class="word" style="animation-delay:0.75s;">Experiences</span>
+                <span class="word" style="animation-delay:0.85s;">That</span><br>
+                <span class="word" style="animation-delay:1s;" class="gt-multi">Inspire</span>
+            </h1>
+
+            <p class="hero-desc">
+                Full-Stack Developer specializing in crafting beautiful, high-performance web applications. Turning
+                complex problems into elegant solutions.
+            </p>
+
+            <div class="hero-btns">
+                <a href="#projects" class="btn-primary">
+                    <span class="iconify" data-icon="mdi:rocket-launch" data-width="16"></span>
+                    View Projects
+                </a>
+                <a href="#contact" class="btn-outline">
+                    <span class="iconify" data-icon="mdi:download" data-width="16"></span>
+                    Download CV
+                </a>
+            </div>
+
+            
+            <div
+                style="display:flex;gap:2.5rem;margin-top:3rem;opacity:0;animation:fadeUp 0.9s ease-out 1.5s forwards;transform:translateY(20px);">
+                <div>
+                    <div style="font-size:1.8rem;font-weight:900;color:#fff;">200<span class="gt-cyan">+</span></div>
+                    <div
+                        style="font-size:0.65rem;color:#475569;text-transform:uppercase;letter-spacing:0.15em;margin-top:2px;">
+                        Projects</div>
+                </div>
+                <div>
+                    <div style="font-size:1.8rem;font-weight:900;color:#fff;">95<span class="gt-cyan">+</span></div>
+                    <div
+                        style="font-size:0.65rem;color:#475569;text-transform:uppercase;letter-spacing:0.15em;margin-top:2px;">
+                        Clients</div>
+                </div>
+                <div>
+                    <div style="font-size:1.8rem;font-weight:900;color:#fff;">8<span class="gt-cyan">+</span></div>
+                    <div
+                        style="font-size:0.65rem;color:#475569;text-transform:uppercase;letter-spacing:0.15em;margin-top:2px;">
+                        Years</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        
+        <section id="about" class="sec">
+            <div class="sec-title rv">About Me</div>
+            <h2 class="sec-heading rv">Passionate <span class="gt-cyan">Developer</span> & Creative Mind</h2>
+            <p class="rv" style="color:#64748b;font-size:0.9rem;line-height:1.9;max-width:550px;margin-bottom:2rem;">
+                I'm Sajjad Khan — a full-stack developer with 8+ years of experience building modern web applications. I
+                combine clean code with stunning design to create products that users love. From startups to
+                enterprises, I've delivered 200+ projects across multiple industries.
+            </p>
+
+            
+            <div class="rv flex flex-wrap gap-2 mb-8">
+                <span class="skill-chip"><span class="iconify" data-icon="mdi:react" data-width="16"
+                        style="color:#61DAFB;"></span> React</span>
+                <span class="skill-chip"><span class="iconify" data-icon="mdi:nextjs" data-width="16"
+                        style="color:#fff;"></span> Next.js</span>
+                <span class="skill-chip"><span class="iconify" data-icon="mdi:language-typescript" data-width="16"
+                        style="color:#3178C6;"></span> TypeScript</span>
+                <span class="skill-chip"><span class="iconify" data-icon="mdi:nodejs" data-width="16"
+                        style="color:#339933;"></span> Node.js</span>
+                <span class="skill-chip"><span class="iconify" data-icon="mdi:language-python" data-width="16"
+                        style="color:#3776AB;"></span> Python</span>
+                <span class="skill-chip"><span class="iconify" data-icon="mdi:palette" data-width="16"
+                        style="color:#F24E1E;"></span> Figma</span>
+                <span class="skill-chip"><span class="iconify" data-icon="mdi:tailwind" data-width="16"
+                        style="color:#06B6D4;"></span> Tailwind</span>
+                <span class="skill-chip"><span class="iconify" data-icon="mdi:database" data-width="16"
+                        style="color:#47A248;"></span> MongoDB</span>
+            </div>
+
+            <!-- GIF Showcase -->
+            <div class="rv grid grid-cols-2 gap-3">
+                <div class="gif-wrapper">
+                    <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding">
+                    <div class="gif-label">⚡ Code Flow</div>
+                </div>
+                <div class="gif-wrapper">
+                    <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" alt="Design">
+                    <div class="gif-label">🎨 Design Process</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- ===== PROJECTS ===== -->
+        <section id="projects" class="sec">
+            <div class="sec-title rv">My Work</div>
+            <h2 class="sec-heading rv">Featured <span class="gt-multi">Projects</span></h2>
+
+            <div class="space-y-6 stg">
+
+            
+                <div class="rv proj-card" style="--c1:#06b6d4;--shadow:rgba(6,182,212,0.15);">
+                    <div class="proj-img">
+                        <img src="./LpJxlQN7dQ.gif" alt="First Portfolio">
+                        <div class="proj-img-overlay"></div>
+                        <div class="proj-number">01</div>
+                        <div class="proj-tag">Portfolio</div>
+                    </div>
+                    <div class="proj-body">
+                        <h3 class="proj-name">First Portfolio</h3>
+                        <p class="proj-desc">A sleek, modern personal portfolio website with smooth animations, dark
+                            theme, and responsive design. Built to showcase creative work with elegance and
+                            professionalism.</p>
+                        <div class="proj-tech">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>GSAP</span><span>Responsive</span>
+                        </div>
+                        <div style="display:flex;gap:1.5rem;">
+                            <a href="https://sajjadwazir4459.github.io/My-personal-portfolio/" class="proj-link" style="--c1:#06b6d4;">
+                                <span class="iconify" data-icon="mdi:open-in-new" data-width="15"></span> Live Preview
+                            </a>
+                            <a href="#" class="proj-link" style="--c1:#94a3b8;">
+                                <span class="iconify" data-icon="mdi:github" data-width="15"></span> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Waziristan Hospital -->
+                <div class="rv proj-card" style="--c1:#10b981;--shadow:rgba(16,185,129,0.15);">
+                    <div class="proj-img">
+                        <img src="./images.jpg"
+                            alt="Waziristan Hospital">
+                        <div class="proj-img-overlay"></div>
+                        <div class="proj-number">02</div>
+                        <div class="proj-tag">Healthcare</div>
+                    </div>
+                    <div class="proj-body">
+                        <h3 class="proj-name">Waziristan Hospital</h3>
+                        <p class="proj-desc">Complete hospital management system with patient registration, appointment
+                            booking, doctor profiles, department info, and emergency contact features. A digital gateway
+                            to quality healthcare.</p>
+                        <div class="proj-tech">
+                            <span>React</span><span>Node.js</span><span>MongoDB</span><span>Tailwind
+                                CSS</span><span>API</span>
+                        </div>
+                        <div style="display:flex;gap:1.5rem;">
+                            <a href="https://sajjadwazir4459.github.io/Hospital/" class="proj-link" style="--c1:#10b981;">
+                                <span class="iconify" data-icon="mdi:open-in-new" data-width="15"></span> Live Preview
+                            </a>
+                            <a href="#" class="proj-link" style="--c1:#94a3b8;">
+                                <span class="iconify" data-icon="mdi:github" data-width="15"></span> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="rv proj-card" style="--c1:#f59e0b;--shadow:rgba(245,158,11,0.15);">
+                    <div class="proj-img">
+                        <img src="./6f4d27c612f1f3bde770ef8216f12391.jpg" alt="SAIM TRAVELS">
+                        <div class="proj-img-overlay"></div>
+                        <div class="proj-number">03</div>
+                        <div class="proj-tag">Travel</div>
+                    </div>
+                    <div class="proj-body">
+                        <h3 class="proj-name">SAIM TRAVELS</h3>
+                        <p class="proj-desc">A vibrant travel agency website featuring tour packages, destination
+                            galleries, booking system, and travel guides. Designed to ignite wanderlust and simplify
+                            trip planning.</p>
+                        <div class="proj-tech">
+                            <span>Next.js</span><span>TypeScript</span><span>Firebase</span><span>Figma</span><span>SEO</span>
+                        </div>
+                        <div style="display:flex;gap:1.5rem;">
+                            <a href="file:///C:/Users/Dell%20Latitude%205590/Desktop/SAIM%20TRAVELS/index.html" class="proj-link" style="--c1:#f59e0b;">
+                                <span class="iconify" data-icon="mdi:open-in-new" data-width="15"></span> Live Preview
+                            </a>
+                            <a href="#" class="proj-link" style="--c1:#94a3b8;">
+                                <span class="iconify" data-icon="mdi:github" data-width="15"></span> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        
+        <section id="gallery" class="sec">
+            <div class="sec-title rv">Vibes</div>
+            <h2 class="sec-heading rv">Work <span class="gt-cyan">Mode</span> ON 🚀</h2>
+
+            <div class="rv grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="gif-wrapper" style="aspect-ratio:4/3;">
+                    <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" alt="Development">
+                    <div class="gif-label">💻 Building Stuff</div>
+                </div>
+                <div class="gif-wrapper" style="aspect-ratio:4/3;">
+                    <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="Debugging">
+                    <div class="gif-label">🐛 Debug Mode</div>
+                </div>
+                <div class="gif-wrapper" style="aspect-ratio:4/3;">
+                    <img src="https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif" alt="Coffee">
+                    <div class="gif-label">☕ Fuel Up</div>
+                </div>
+                <div class="gif-wrapper" style="aspect-ratio:4/3;">
+                    <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Success">
+                    <div class="gif-label">🎉 When It Works!</div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        
+        <section id="contact" class="sec" style="padding-bottom:6rem;">
+            <div class="sec-title rv">Contact</div>
+            <h2 class="sec-heading rv">Let's <span class="gt-cyan">Connect</span></h2>
+
+            <div class="rv space-y-3 mb-8" style="max-width:500px;">
+                <div class="contact-card">
+                    <div class="contact-icon"
+                        style="background:rgba(6,182,212,0.1);border:1px solid rgba(6,182,212,0.15);">
+                        <span class="iconify" data-icon="mdi:email-outline" data-width="22"
+                            style="color:#06b6d4;"></span>
+                    </div>
+                    <div>
+                        <div
+                            style="font-size:0.65rem;color:#475569;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:2px;">
+                            Email</div>
+                        <div style="font-size:0.9rem;font-weight:600;color:#fff;">sajjad@khan.dev</div>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"
+                        style="background:rgba(59,130,246,0.1);border:1px solid rgba(59,130,246,0.15);">
+                        <span class="iconify" data-icon="mdi:phone-outline" data-width="22"
+                            style="color:#3b82f6;"></span>
+                    </div>
+                    <div>
+                        <div
+                            style="font-size:0.65rem;color:#475569;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:2px;">
+                            Phone</div>
+                        <div style="font-size:0.9rem;font-weight:600;color:#fff;">+92 300 1234567</div>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"
+                        style="background:rgba(139,92,246,0.1);border:1px solid rgba(139,92,246,0.15);">
+                        <span class="iconify" data-icon="mdi:map-marker-outline" data-width="22"
+                            style="color:#8b5cf6;"></span>
+                    </div>
+                    <div>
+                        <div
+                            style="font-size:0.65rem;color:#475569;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:2px;">
+                            Location</div>
+                        <div style="font-size:0.9rem;font-weight:600;color:#fff;">Waziristan, Pakistan 🇵🇰</div>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"
+                        style="background:rgba(16,185,129,0.1);border:1px solid rgba(16,185,129,0.15);">
+                        <span class="iconify" data-icon="mdi:whatsapp" data-width="22" style="color:#10b981;"></span>
+                    </div>
+                    <div>
+                        <div
+                            style="font-size:0.65rem;color:#475569;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:2px;">
+                            WhatsApp</div>
+                        <div style="font-size:0.9rem;font-weight:600;color:#fff;">+92 300 1234567</div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="rv" style="max-width:500px;">
+                <form onsubmit="handleSubmit(event)" style="display:flex;flex-direction:column;gap:0.75rem;">
+                    <input type="text" required placeholder="Your Name"
+                        style="padding:0.85rem 1.2rem;border-radius:12px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);color:#fff;font-size:0.85rem;font-family:'Inter';outline:none;transition:border-color 0.3s;"
+                        onfocus="this.style.borderColor='rgba(6,182,212,0.4)'"
+                        onblur="this.style.borderColor='rgba(255,255,255,0.06)'">
+                    <input type="email" required placeholder="Your Email"
+                        style="padding:0.85rem 1.2rem;border-radius:12px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);color:#fff;font-size:0.85rem;font-family:'Inter';outline:none;transition:border-color 0.3s;"
+                        onfocus="this.style.borderColor='rgba(6,182,212,0.4)'"
+                        onblur="this.style.borderColor='rgba(255,255,255,0.06)'">
+                    <textarea rows="4" required placeholder="Your Message..."
+                        style="padding:0.85rem 1.2rem;border-radius:12px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);color:#fff;font-size:0.85rem;font-family:'Inter';outline:none;resize:none;transition:border-color 0.3s;"
+                        onfocus="this.style.borderColor='rgba(6,182,212,0.4)'"
+                        onblur="this.style.borderColor='rgba(255,255,255,0.06)'"></textarea>
+                    <button type="submit" id="sendBtn" class="btn-primary"
+                        style="justify-content:center;margin-top:0.25rem;">
+                        <span class="iconify" data-icon="mdi:send" data-width="16"></span>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        
+        <div
+            style="padding:1.5rem 3rem;border-top:1px solid rgba(255,255,255,0.03);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;">
+            <p style="font-size:0.7rem;color:#334155;">© 2025 Sajjad Khan. All rights reserved.</p>
+            <p style="font-size:0.7rem;color:#334155;">Made with <span style="color:#06b6d4;">♥</span> in Waziristan</p>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+
+</body>
+
+</html>
