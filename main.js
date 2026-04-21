@@ -1,19 +1,19 @@
 
-    (function () {
-        const box = document.getElementById('imgParticles');
-        for (let i = 0; i < 20; i++) {
-            const p = document.createElement('div');
-            p.className = 'img-particle';
-            p.style.left = Math.random() * 100 + '%';
-            p.style.bottom = Math.random() * 30 + '%';
-            p.style.animationDuration = (4 + Math.random() * 6) + 's';
-            p.style.animationDelay = Math.random() * 5 + 's';
-            const colors = ['rgba(6,182,212,0.5)', 'rgba(139,92,246,0.4)', 'rgba(59,130,246,0.4)'];
-            p.style.background = colors[i % 3];
-            p.style.width = p.style.height = (1 + Math.random() * 2) + 'px';
-            box.appendChild(p);
-        }
-    })();
+(function () {
+    const box = document.getElementById('imgParticles');
+    for (let i = 0; i < 20; i++) {
+        const p = document.createElement('div');
+        p.className = 'img-particle';
+        p.style.left = Math.random() * 100 + '%';
+        p.style.bottom = Math.random() * 30 + '%';
+        p.style.animationDuration = (4 + Math.random() * 6) + 's';
+        p.style.animationDelay = Math.random() * 5 + 's';
+        const colors = ['rgba(6,182,212,0.5)', 'rgba(139,92,246,0.4)', 'rgba(59,130,246,0.4)'];
+        p.style.background = colors[i % 3];
+        p.style.width = p.style.height = (1 + Math.random() * 2) + 'px';
+        box.appendChild(p);
+    }
+})();
 
 
 const topNav = document.getElementById('topNav');
